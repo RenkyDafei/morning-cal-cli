@@ -77,7 +77,7 @@ function printHelp() {
   console.log(`晨光日程 CLI (morning-cal) v${pkg.version}
 
 安装:
-  npm install -g github:<用户名>/morning-cal-cli
+  npm install -g github:RenkyDafei/morning-cal-cli
 
 登录认证:
   morning-cal auth login                        打开网页版登录并引导配置令牌

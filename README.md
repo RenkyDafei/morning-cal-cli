@@ -9,7 +9,7 @@
 需要先安装 **Node.js 18+**（建议 LTS 版本）。
 
 ```bash
-npm install -g github:<你的用户名>/morning-cal-cli
+npm install -g github:RenkyDafei/morning-cal-cli
 
 # 验证安装成功
 morning-cal --help
