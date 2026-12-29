@@ -1,0 +1,24 @@
+{
+  "name": "morning-cal-cli",
+  "version": "1.0.0",
+  "description": "晨光日程 CLI & MCP 工具（零依赖，支持本地存储与云端同步）",
+  "type": "module",
+  "bin": {
+    "morning-cal": "./cli.mjs",
+    "morning-cal-mcp": "./mcp-server.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "mcp-server.mjs",
+    "lib/",
+    "firebase-applet-config.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "cli": "node cli.mjs",
+    "mcp": "node mcp-server.mjs"
+  }
+}
